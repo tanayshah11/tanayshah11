@@ -32,7 +32,7 @@ tanay@github:~$ curl -s tanayshah.dev/links
 
 <div align="center">
 
-**[tanayshah.dev/hire →](https://tanayshah.dev/hire)**
+**[tanayshah.dev/hire →](https://tanayshah.dev/hire/)**
 
 </div>
 
@@ -46,7 +46,7 @@ first-engineer, and early-stage AI roles.
 
 → Email: tanayshah2024@gmail.com  
 → Portfolio: [tanayshah.dev](https://tanayshah.dev)  
-→ Hire page: [tanayshah.dev/hire](https://tanayshah.dev/hire)  
+→ Hire page: [tanayshah.dev/hire](https://tanayshah.dev/hire/)  
 → Resume: [Tanay_Shah_Resume.pdf](https://tanayshah.dev/assets/Tanay_Shah_Resume.pdf)  
 → LinkedIn: [linkedin.com/in/tanayshah11](https://linkedin.com/in/tanayshah11)
 
