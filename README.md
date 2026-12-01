@@ -9,10 +9,11 @@ tanay@github:~$ whoami
 > Tanay Shah
 
 tanay@github:~$ cat /etc/profile
-> Founding AI Engineer · New York City
+> AI Infrastructure Engineer · New York City
+> Analyst @ TQ Ventures · prev. Founding Engineer @ Structured AI (YC F25)
 > CS @ UMD '25 · Departmental Honors · Statistics minor
 > I build things that shouldn't work, but do.
-> Currently: production agent infrastructure, sandboxed
+> Building: production agent infrastructure, sandboxed
 > Python runtimes, MCP servers, iOS apps from zero.
 
 tanay@github:~$ whereis tanay
@@ -20,7 +21,7 @@ tanay@github:~$ whereis tanay
 
 tanay@github:~$ curl -s tanayshah.dev/links
 > https://tanayshah.dev
-> https://tanayshah.dev/hire
+> https://tanayshah.dev/hire/
 > https://linkedin.com/in/tanayshah11
 > https://github.com/tanayshah11
 > tanayshah2024@gmail.com
@@ -28,25 +29,19 @@ tanay@github:~$ curl -s tanayshah.dev/links
 
 ---
 
-<h3><code>// open to hire · May 2026</code></h3>
+<h3><code>// about</code></h3>
 
-<div align="center">
-
-**[tanayshah.dev/hire →](https://tanayshah.dev/hire/)**
-
-</div>
-
-**Tanay Shah** is a **Founding AI Engineer** in **New York City**, available
-for hire as of May 2026. Most recently: 14 weeks of founding-engineer reps at
-a **Y Combinator F25** AI startup — production agent infrastructure
-(LangGraph + Anthropic Claude), a hardened Python sandbox (bubblewrap +
-seccomp + AST validation) for Zero-Data-Retention compliance, durable
-event-sourced chat backends, iOS apps shipped from zero. Open to founding,
-first-engineer, and early-stage AI roles.
+**Tanay Shah** is an **AI infrastructure engineer** in **New York City**,
+currently an **Analyst at TQ Ventures**. Previously **Founding Engineer at
+Structured AI** (Y Combinator F25, Feb – June 2026): production agent
+infrastructure (LangGraph + Anthropic Claude), a hardened Python sandbox
+(bubblewrap + seccomp + AST validation) for Zero-Data-Retention compliance,
+durable event-sourced chat backends, iOS apps shipped from zero. Not looking,
+but always open to a good conversation about agent infrastructure.
 
 → Email: tanayshah2024@gmail.com  
 → Portfolio: [tanayshah.dev](https://tanayshah.dev)  
-→ Hire page: [tanayshah.dev/hire](https://tanayshah.dev/hire/)  
+→ Contact: [tanayshah.dev/hire](https://tanayshah.dev/hire/)  
 → Resume: [Tanay_Shah_Resume.pdf](https://tanayshah.dev/assets/Tanay_Shah_Resume.pdf)  
 → LinkedIn: [linkedin.com/in/tanayshah11](https://linkedin.com/in/tanayshah11)
 
@@ -58,7 +53,7 @@ first-engineer, and early-stage AI roles.
 
 **[tanayshah.dev →](https://tanayshah.dev/)**
 
-<sub>AI engineer in NYC · founding-engineer reps · agent infrastructure · sandboxed runtimes · MCP · iOS · ZDR-grade</sub>
+<sub>AI infrastructure engineer in NYC · agent infrastructure · sandboxed runtimes · MCP · iOS · ZDR-grade</sub>
 
 </div>
 
